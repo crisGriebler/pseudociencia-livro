@@ -1,11 +1,18 @@
-# Planejamento de capítulo
+---
+name: chapter-planning
+description: Break a book chapter into research questions, claims, examples and narrative objectives.
+---
 
-Use antes de qualquer pesquisa ou redação.
+# Chapter Planning
 
-1. Formule uma pergunta-guia que possa ser respondida com evidências.
-2. Delimite público, extensão, conceitos e alegações fora de escopo.
-3. Liste riscos editoriais, sobretudo danos sociais que exigem cuidado causal.
-4. Defina quais evidências seriam suficientes e quais especialistas revisarão o resultado.
-5. Registre o briefing e aguarde aprovação do Editor-Chefe.
+When planning a chapter:
 
-**Saída:** briefing preenchido, sem prosa de capítulo.
+1. Define the central question.
+2. Define the central thesis.
+3. Identify concepts requiring explanation.
+4. Identify claims requiring evidence.
+5. Identify possible real-world examples.
+6. Identify counterarguments.
+7. Generate research tasks.
+
+Return a Chapter Brief with central question, thesis, reader takeaway, concepts, claims requiring evidence, research questions, potential examples, counterarguments and open questions.

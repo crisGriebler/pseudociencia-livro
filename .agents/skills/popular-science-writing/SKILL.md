@@ -1,11 +1,10 @@
-# Escrita de divulgação científica
+---
+name: popular-science-writing
+description: Transform verified research into accessible popular science prose.
+---
 
-Use somente com pesquisa aprovada.
+# Popular Science Writing
 
-1. Abra com uma pergunta, caso ou tensão que represente o problema sem exagero.
-2. Desenvolva uma ideia principal por seção, com exemplos e fontes verificáveis.
-3. Explique mecanismos e incertezas em linguagem comum.
-4. Distingua o que estudos mostram do que o texto infere.
-5. Termine com implicações práticas proporcionais à evidência.
+Prefer concrete examples, short explanations, analogies, narrative openings and clear transitions. Avoid unnecessary jargon. When jargon is required, provide the term, a simple explanation and an example.
 
-**Saída:** rascunho no template; nunca invente citações ou dados.
+Never simplify a concept until it becomes incorrect. Clearly distinguish fact, interpretation, hypothesis and author argument.

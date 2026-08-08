@@ -1,11 +1,15 @@
-# Revisão adversarial
+---
+name: adversarial-review
+description: Challenge the reasoning of a chapter and identify weak or unfair arguments.
+---
 
-Use após a checagem factual.
+# Adversarial Review
 
-1. Identifique premissas não examinadas e termos ambíguos.
-2. Procure explicações alternativas, casos-limite e evidências que reduzam a confiança na tese.
-3. Teste se críticas a práticas pseudocientíficas foram apresentadas sem caricaturar seus defensores.
-4. Diferencie crítica relevante de falsa equivalência.
-5. Priorize problemas por impacto no argumento, na justiça e no risco de dano.
+For each major argument:
 
-**Saída:** lista acionável de objeções, evidências faltantes e revisões sugeridas.
+1. State the argument.
+2. Identify assumptions.
+3. Construct the strongest counterargument.
+4. Search for contradictory evidence.
+5. Identify logical weaknesses.
+6. Rate robustness as **ROBUST**, **MOSTLY ROBUST**, **NEEDS REVISION** or **WEAK**.

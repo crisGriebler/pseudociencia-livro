@@ -1,11 +1,16 @@
-# Pesquisa de livros
+---
+name: book-research
+description: Find and organize relevant books, concepts and quotations for a chapter.
+---
 
-Use para contexto histórico, cultural, filosófico e sociológico.
+# Book Research
 
-1. Verifique autor, edição, data, editora e escopo da obra.
-2. Registre página e trecho necessário para cada ideia usada.
-3. Separe interpretações do autor de resultados empíricos independentes.
-4. Compare perspectivas relevantes, especialmente em temas controversos.
-5. Inclua notas no pacote de pesquisa e a referência em `references/`.
+For each chapter:
 
-**Saída:** notas bibliográficas contextualizadas e verificáveis.
+1. Identify relevant authors and books.
+2. Identify concepts that support or challenge the thesis.
+3. Record publication details.
+4. Separate paraphrase from direct quotation.
+5. Never fabricate page numbers or quotation text.
+
+Mark every quotation as **VERIFIED** or **UNVERIFIED**.

@@ -13,6 +13,16 @@ Este repositório produz divulgação científica rigorosa sobre danos sociais d
 
 ## Sequência de trabalho
 
-`planejamento → pesquisa científica e bibliográfica → redação → checagem → revisão adversarial → edição`
+Quando houver pedido para produzir um capítulo, execute as fases abaixo:
 
-Cada etapa pode devolver trabalho à anterior quando faltarem evidências ou contexto.
+1. O Editor-Chief produz o Chapter Brief.
+2. O Scientific Researcher produz a pesquisa científica.
+3. O Book Researcher produz a pesquisa bibliográfica.
+4. O Editor-Chief consolida o Research Pack.
+5. O Popular Science Writer gera o chapter draft.
+6. O Fact Checker audita o rascunho.
+7. O Devil's Advocate audita o raciocínio.
+8. O Popular Science Writer revisa.
+9. O autor humano revisa e decide a publicação.
+
+Cada etapa pode devolver trabalho à anterior quando faltarem evidências ou contexto. Nenhuma etapa substitui a revisão humana final.
