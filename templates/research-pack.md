@@ -1,45 +1,41 @@
-# Research Pack
+# Chapter Research Pack
 
-Chapter:
+## Central question
 
 ## Central thesis
 
-## Scientific evidence
+## Reader takeaway
 
-### Claim 001
+## Author questions
 
-Evidence:
-Confidence:
-References:
+## Author experiences
 
-### Claim 002
+## Author observations
 
-Evidence:
-Confidence:
-References:
+## Author hypotheses
 
----
+## Relevant scientific evidence
 
-## Books
+## Relevant books
 
-### Book 001
+## Relevant concepts
 
-Author:
-Title:
-Relevant idea:
+## Historical or contemporary cases
 
----
-
-## Real-world examples
-
----
+## Contradictory evidence
 
 ## Counterarguments
 
----
+## Narrative opportunities
 
-## Open questions
+## Possible opening scenes
 
----
+## Questions the reader is likely to ask
+
+## Candidate central question
+
+## Candidate closing question
+
+## Unresolved research gaps
 
 ## Sources

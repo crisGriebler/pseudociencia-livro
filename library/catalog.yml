@@ -1,0 +1,37 @@
+books:
+  - id: BOOK-001
+    title: O Andar do Bêbado
+    author: Leonard Mlodinow
+    themes: [probabilidade, acaso, vieses, percepção-de-padrões]
+    status: catalogued
+    notes: library/notes/BOOK-001.md
+  - id: BOOK-002
+    title: Factfulness
+    author: Hans Rosling, Ola Rosling e Anna Rosling Rönnlund
+    themes: [dados, vieses, percepção-social, risco]
+    status: catalogued
+    notes: library/notes/BOOK-002.md
+  - id: BOOK-003
+    title: Obras de Carl Sagan (seleção a definir)
+    author: Carl Sagan
+    themes: [ciência, ceticismo, pensamento-crítico, comunicação]
+    status: catalogued
+    notes: library/notes/BOOK-003.md
+  - id: BOOK-004
+    title: Obras de Yuval Noah Harari (seleção a definir)
+    author: Yuval Noah Harari
+    themes: [sociedade, cultura, comportamento-humano, narrativa]
+    status: catalogued
+    notes: library/notes/BOOK-004.md
+  - id: BOOK-005
+    title: Obras de Richard Feynman (seleção a definir)
+    author: Richard Feynman
+    themes: [ciência, clareza, autoengano, método]
+    status: catalogued
+    notes: library/notes/BOOK-005.md
+  - id: BOOK-006
+    title: Ciência e Pseudociência
+    author: Ronaldo Pilati
+    themes: [pseudociência, ciência, pensamento-crítico]
+    status: catalogued
+    notes: library/notes/BOOK-006.md
