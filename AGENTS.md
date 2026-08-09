@@ -10,19 +10,17 @@ Este repositório produz divulgação científica rigorosa sobre danos sociais d
 4. Declare incerteza, limitações metodológicas, conflitos de interesse e controvérsias.
 5. Critique ideias e práticas, nunca humilhe pessoas ou comunidades.
 6. Registre resultados intermediários com os templates do projeto.
+7. Preserve as perguntas originais do autor; não as reescreva nem as apague.
+8. Use experiências pessoais somente com status `APPROVED`; não invente detalhes, diálogos ou pensamentos.
+9. Trate hipóteses do autor como hipóteses até que pesquisa e revisão adversarial as avaliem.
+10. Use tags de rastreabilidade internas e remova-as antes da versão para leitores.
 
 ## Sequência de trabalho
 
-Quando houver pedido para produzir um capítulo, execute as fases abaixo:
+Antes de cada Chapter Brief, o Editor-Chief verifica material relevante em `author/` e `library/`, sem obrigação de usar material pessoal quando não houver conexão orgânica.
 
-1. O Editor-Chief produz o Chapter Brief.
-2. O Scientific Researcher produz a pesquisa científica.
-3. O Book Researcher produz a pesquisa bibliográfica.
-4. O Editor-Chief consolida o Research Pack.
-5. O Popular Science Writer gera o chapter draft.
-6. O Fact Checker audita o rascunho.
-7. O Devil's Advocate audita o raciocínio.
-8. O Popular Science Writer revisa.
-9. O autor humano revisa e decide a publicação.
+`material do autor → Editor-Chief → Chapter Brief → pesquisa científica + pesquisa bibliográfica → Research Pack → Writer → Draft V1 → Fact Checker + Devil's Advocate → revisão → autor → aprovação`
+
+O Writer utiliza as skills de escrita, raciocínio narrativo, desenvolvimento de perguntas autorais e integração de anedotas quando aplicáveis.
 
 Cada etapa pode devolver trabalho à anterior quando faltarem evidências ou contexto. Nenhuma etapa substitui a revisão humana final.

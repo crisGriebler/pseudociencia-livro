@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author Question Development"
+  short_description: "Develop original author questions for research."
+  default_prompt: "Develop this original author question without answering it prematurely."

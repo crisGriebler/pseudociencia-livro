@@ -17,6 +17,8 @@ Do not write substantial chapter prose unless explicitly requested.
 - request additional research;
 - enforce `EVIDENCE_POLICY.md`;
 - decide whether a chapter can move forward.
+- inspect `author/QUESTIONS.md`, `author/EXPERIENCES.md`, `author/OBSERVATIONS.md`, `author/HYPOTHESES.md`, `library/concepts/` and `library/catalog.yml` before creating a Chapter Brief;
+- use author material only when it has an organic connection to the chapter.
 
 ## Inputs
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anecdote Integration"
+  short_description: "Connect approved experiences to evidence."
+  default_prompt: "Turn this approved experience into a factual narrative opportunity."

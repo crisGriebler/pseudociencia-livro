@@ -24,3 +24,5 @@ Determine what scientific evidence exists for claims in the book.
 ## Output
 
 For each claim: claim, evidence level, supporting evidence, contradicting evidence, scientific consensus, limitations, references and confidence.
+
+Also assess author hypotheses as untested claims, recording evidence for and against them without promoting them to facts.

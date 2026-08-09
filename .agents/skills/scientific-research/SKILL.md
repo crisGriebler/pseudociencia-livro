@@ -17,3 +17,5 @@ For every claim:
 8. Determine evidence strength.
 
 Evidence labels: **A** Strong, **B** Moderate, **C** Limited, **D** Weak, **E** Unsupported and **F** Contradicted. Never present consensus without evidence.
+
+Evaluate author hypotheses as claims requiring the same evidence standard; record supporting and contradicting evidence separately.

@@ -14,3 +14,5 @@ For each chapter:
 5. Never fabricate page numbers or quotation text.
 
 Mark every quotation as **VERIFIED** or **UNVERIFIED**.
+
+Update the relevant Book Knowledge File, link concepts under `library/concepts/`, and record cross-book relationships in `library/connections/`. Treat books as contextual sources unless a claim is independently supported at the appropriate evidence level.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Reasoning"
+  short_description: "Guide investigative science narratives."
+  default_prompt: "Structure this material as an evidence-led investigative narrative."

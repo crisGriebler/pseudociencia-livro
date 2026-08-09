@@ -22,3 +22,20 @@ Sistema editorial multiagente para um livro de divulgação científica sobre os
 6. O **Editor-Chefe** incorpora as revisões e autoriza a passagem para a etapa seguinte.
 
 Antes de executar qualquer papel, leia seu arquivo em `agents/` e a habilidade correspondente em `.agents/skills/`.
+
+## Acrescentar matéria-prima do projeto
+
+### Novo livro
+
+1. Crie um ID `BOOK-###` em `library/catalog.yml` e aponte para `library/notes/BOOK-###.md`.
+2. Copie a estrutura de `templates/book-knowledge-file.md` para a nota.
+3. Registre somente ideias efetivamente verificadas; use citação direta apenas com `Verified: YES` e página/edição registradas.
+
+### Pergunta, experiência, observação ou hipótese do autor
+
+- Acrescente uma pergunta imutável com ID `Q-###` em `author/QUESTIONS.md`.
+- Registre experiência com ID `EXP-###` em `author/EXPERIENCES.md`; somente `APPROVED` pode chegar à versão final.
+- Registre observação com ID `OBS-###` em `author/OBSERVATIONS.md`.
+- Registre hipótese com ID `HYP-###` em `author/HYPOTHESES.md`; ela deve ser avaliada pelo Pesquisador Científico e pelo Advogado do Diabo.
+
+Use as tags descritas em `book/TRACEABILITY_TAGS.md` nos materiais internos e remova-as antes da publicação.
