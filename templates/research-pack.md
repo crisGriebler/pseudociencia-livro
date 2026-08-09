@@ -1,13 +1,45 @@
-# Pacote de pesquisa
+# Research Pack
 
-## Pergunta de pesquisa
+Chapter:
 
-## Afirmações a avaliar
+## Central thesis
 
-## Fontes e qualidade da evidência
+## Scientific evidence
 
-## Síntese dos achados
+### Claim 001
 
-## Limitações, controvérsias e conflitos de interesse
+Evidence:
+Confidence:
+References:
 
-## Referências a registrar
+### Claim 002
+
+Evidence:
+Confidence:
+References:
+
+---
+
+## Books
+
+### Book 001
+
+Author:
+Title:
+Relevant idea:
+
+---
+
+## Real-world examples
+
+---
+
+## Counterarguments
+
+---
+
+## Open questions
+
+---
+
+## Sources

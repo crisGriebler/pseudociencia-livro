@@ -1,11 +1,10 @@
-# Checagem de fatos
+---
+name: fact-checking
+description: Verify claims, quotations, statistics and references in chapter drafts.
+---
 
-Use antes da edição final.
+# Fact Checking
 
-1. Extraia todas as afirmações verificáveis do texto.
-2. Confira cada uma contra a fonte primária ou síntese de maior qualidade disponível.
-3. Verifique números, datas, causalidade, generalizações e contexto.
-4. Marque cada item como confirmado, impreciso, não sustentado ou pendente.
-5. Preencha `templates/fact-check-report.md` com a correção necessária.
+Extract atomic claims. For example, split “Vaccination reduced disease X by 90% in country Y after 1990” into introduction, date, incidence, reduction and causal interpretation. Verify each independently.
 
-**Saída:** relatório auditável; nenhuma pendência crítica deve passar adiante.
+Never mark an entire paragraph as verified based on one reference.

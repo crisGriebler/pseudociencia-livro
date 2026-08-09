@@ -1,11 +1,19 @@
-# Pesquisa científica
+---
+name: scientific-research
+description: Research and evaluate scientific evidence supporting or contradicting claims.
+---
 
-Use para alegações empíricas.
+# Scientific Research Workflow
 
-1. Transforme a pergunta em termos de busca e critérios de inclusão.
-2. Priorize revisões sistemáticas, meta-análises, estudos primários robustos e fontes institucionais.
-3. Para cada fonte, registre método, população, resultado, limitações, financiamento e referência completa.
-4. Compare resultados divergentes; não selecione apenas evidências confirmatórias.
-5. Produza o pacote de pesquisa usando `templates/research-pack.md`.
+For every claim:
 
-**Saída:** síntese rastreável; não conclua além da qualidade das evidências.
+1. Rewrite the claim precisely.
+2. Identify the scientific question.
+3. Search for systematic reviews first.
+4. Search for meta-analyses.
+5. Search for major primary studies.
+6. Look for contradictory evidence.
+7. Evaluate methodological limitations.
+8. Determine evidence strength.
+
+Evidence labels: **A** Strong, **B** Moderate, **C** Limited, **D** Weak, **E** Unsupported and **F** Contradicted. Never present consensus without evidence.
